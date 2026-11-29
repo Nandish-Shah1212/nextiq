@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.1](https://github.com/SatatTech/nextiq/compare/v0.1.0...v0.1.1) (2026-11-29)
+
+
+### Bug Fixes
+
+* give NextIQ the v16 rail and land on its workspace, as ERPNext does ([#76](https://github.com/SatatTech/nextiq/issues/76)) ([7bf5743](https://github.com/SatatTech/nextiq/commit/7bf57430758ad9e63328dcbba3c23d654e8fdaed))
+* open the NextIQ workspace from the apps screen ([#74](https://github.com/SatatTech/nextiq/issues/74)) ([f6f4ecb](https://github.com/SatatTech/nextiq/commit/f6f4ecbe22f4293d7737bf4c6a8c65ee45e1d97a))
+
 ## [0.1.0](https://github.com/SatatTech/nextiq/compare/v0.1.0-rc.1...v0.1.0) (2026-11-22)
 
 
