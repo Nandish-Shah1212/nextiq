@@ -59,7 +59,13 @@
     ".": {
       "release-type": "python",
       "package-name": "nextiq",
-      "changelog-path": "CHANGELOG.md"
+      "changelog-path": "CHANGELOG.md",
+      "extra-files": [
+        {
+          "type": "generic",
+          "path": "nextiq/__init__.py"
+        }
+      ]
     }
   }
 }
