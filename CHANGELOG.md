@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.2](https://github.com/SatatTech/nextiq/compare/v0.1.1...v0.1.2) (2026-11-30)
+
+
+### Bug Fixes
+
+* keep __version__ in step with each release ([5d39e4c](https://github.com/SatatTech/nextiq/commit/5d39e4cbbcd0049e7e9a2ca87f3cc531519a64ee))
+* keep __version__ in step with each release ([370a028](https://github.com/SatatTech/nextiq/commit/370a0282e4e9279f49c601b092c04df82f3575d4))
+
 ## [0.1.1](https://github.com/SatatTech/nextiq/compare/v0.1.0...v0.1.1) (2026-11-29)
 
 
