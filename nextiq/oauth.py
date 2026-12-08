@@ -15,8 +15,9 @@ from nextiq.constants import SERVICE_URL
 # ── Config helpers ────────────────────────────────────────────────────────────
 
 def _service_url():
-    # site_config override for dev; falls back to the baked-in production URL
-    return SERVICE_URL
+    # Read from site_config.json ("nextiq_service_url"); falls back to the default URL
+    url = frappe.conf.get("nextiq_service_url")
+    return (url or SERVICE_URL).rstrip("/")
 
 
 def _relay_secret():
